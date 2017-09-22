@@ -28,15 +28,29 @@ The settings page contains the following components:
 * Text Box: ‘Emergency Contact’ = Enter twitter handle of personal contact. Emergency contact can be a caregiver, family member or friend etc. You can add up to three contacts.
 * Button: ‘Submit’ = Save Settings. 
 
-
-
-
-
-
-
-
-
-
+## How to install?
+The app has not been launched to Google Play Store yet. So, needs to be installed using a workaround as explained below.
+### Pre-requisite:
+1. Install 'Apk Editor' from Play Store. This app helps install unsigned apps.
+### Steps to install.
+1. Download Bachao.apk from http://www.droidbin.com/p1bqege6ijujem8836h108nvh43 
+2. Open the 'Apk Editor' app.
+3. Click 'Select Apk File'.
+![](https://github.com/bachao/Demo/blob/master/4.jpg|width=200)
+4. Tap 'Bachao.apk'.
+![](https://github.com/bachao/Demo/blob/master/5.jpg)
+5. Tap 'Common Edit'.
+![](https://github.com/bachao/Demo/blob/master/6.jpg)	
+6. In the 'Install Location' field select 'Internal only'.
+![](https://github.com/bachao/Demo/blob/master/7.jpg)
+7. Tap Save.
+8. Ignore the ad.
+![](https://github.com/bachao/Demo/blob/master/8.jpg)
+9. Click 'Install'.
+![](https://github.com/bachao/Demo/blob/master/9.jpg)
+![](https://github.com/bachao/Demo/blob/master/10.jpg)
+10. You are all set.
+![](https://github.com/bachao/Demo/blob/master/11.jpg)
 
 ## How to use?
 ### Save Settings:
@@ -47,7 +61,10 @@ The settings page contains the following components:
 * Bachao Service Name: Twitter handle for Bachao Service. 
 * Add Contacts: Twitter handles for emergency contacts.
 
+
+
 Note: Twitter handles are usually in the format @someone. Please do not enter @ because the system auto appends it.
+
 ### During emergency:
 1.	Press the round ‘Bachao’ button.
 2.	Kindly allow the app to use geo location if asked.
@@ -60,22 +77,6 @@ Note: Twitter handles are usually in the format @someone. Please do not enter @ 
 When ‘Bachao’ Button pressed:
 * ‘c’ gets a tweet to contact Bachao Service ‘b’ with a’s location. 
 * ‘c’ and ‘b’ can co-ordinate to provide immediate assistance to ‘a’.
- 
-## How to install?
-The app has not been launched to Google Play Store yet. So, needs to be installed using a workaround as explained below.
-### Pre-requisite:
-1. Install 'Apk Editor' from Play Store. This app helps install unsigned apps.
-### Steps to install.
-1. Download Bachao.apk from http://www.droidbin.com/p1bqege6ijujem8836h108nvh43 
-2. Open the 'Apk Editor' app.
-3. Click 'Select Apk File'.
-4. Tap 'Bachao.apk'.
-5. Tap 'Common Edit'.	
-6. In the 'Install Location' field select 'Internal only'.
-7. Tap Save.
-8. Ignore the ad.
-9. Click 'Install'.
-10. You are all set.
  
 
 
