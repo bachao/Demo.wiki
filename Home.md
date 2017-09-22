@@ -5,29 +5,28 @@ Bachao is a personal emergency response app which lets you notify emergency cont
 
 ## App Anatomy
 ### Home page
+
+![Home Page](https://github.com/bachao/Demo/blob/master/1.PNG)
+
 Purpose: The entry point for the app.
  
 The home page contains the following components:
 * Button: ‘Settings’ = Go to settings page.
 * Button ‘Bachao’ = Press during distress.
 
-
-
-
-
-
-
-
 ### Settings page 
+
+![Settings Page](https://github.com/bachao/Demo/blob/master/2.PNG)
+
 Purpose: Save important information related to the user and whom to contact during emergency.
 
  
 The settings page contains the following components:
-* Button ‘Home’ = Go to home page.
-* Text Box ‘Name’ = Enter your full name.
-* Text Box ‘Service Name’ = Enter twitter handle of Bachao Service Name. Bachao Service can be a hospital, Ambulance, NGO etc.
-* Text Box ‘Emergency Contact’ = Enter twitter handle of personal contact. Emergency contact can be a caregiver, family member or friend etc. You can add up to three contacts.
-* Button ‘Submit’ = Save Settings. 
+* Button: ‘Home’ = Go to home page.
+* Text Box: ‘Name’ = Enter your full name.
+* Text Box: ‘Service Name’ = Enter twitter handle of Bachao Service Name. Bachao Service can be a hospital, Ambulance, NGO etc.
+* Text Box: ‘Emergency Contact’ = Enter twitter handle of personal contact. Emergency contact can be a caregiver, family member or friend etc. You can add up to three contacts.
+* Button: ‘Submit’ = Save Settings. 
 
 
 
@@ -44,20 +43,23 @@ The settings page contains the following components:
 1.	Tap settings button.
 2.	Enter details like the example below:
  
-Name: Enter full name in plain alphabets. 
-Bachao Service Name: Twitter handle for Bachao Service. 
-Add Contacts: Twitter handles for emergency contacts.
+* Name: Enter full name in plain alphabets. 
+* Bachao Service Name: Twitter handle for Bachao Service. 
+* Add Contacts: Twitter handles for emergency contacts.
+
 Note: Twitter handles are usually in the format @someone. Please do not enter @ because the system auto appends it.
 ### During emergency:
 1.	Press the round ‘Bachao’ button.
 2.	Kindly allow the app to use geo location if asked.
+
 ### Example scenario: 
-Bachao Service: b
-In danger: a
-Emergency contact: c
+* Bachao Service: b
+* In danger: a
+* Emergency contact: c
+
 When ‘Bachao’ Button pressed:
-1)	‘c’ gets a tweet to contact Bachao Service ‘b’ with a’s location. 
-2)	‘c’ and ‘b’ can co-ordinate to provide immediate assistance to ‘a’.
+* ‘c’ gets a tweet to contact Bachao Service ‘b’ with a’s location. 
+* ‘c’ and ‘b’ can co-ordinate to provide immediate assistance to ‘a’.
  
 ## How to install?
 The app has not been launched to Google Play Store yet. So, needs to be installed using a workaround as explained below.
@@ -67,20 +69,13 @@ The app has not been launched to Google Play Store yet. So, needs to be installe
 1. Download Bachao.apk from http://www.droidbin.com/p1bqege6ijujem8836h108nvh43 
 2. Open the 'Apk Editor' app.
 3. Click 'Select Apk File'.
- 
-Tap 'Bachao.apk'.
- 
-3.	Tap 'Common Edit'.
- 
-4.	
-5.	In the 'Install Location' field select 'Internal only'.
- 
+4. Tap 'Bachao.apk'.
+5. Tap 'Common Edit'.	
+6. In the 'Install Location' field select 'Internal only'.
 7. Tap Save.
-8. Ignore the ad and Click 'Install'.
- 
- 
- 
-9. You are all set.
+8. Ignore the ad.
+9. Click 'Install'.
+10. You are all set.
  
 
 
