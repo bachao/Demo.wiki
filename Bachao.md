@@ -33,25 +33,16 @@ The app has not been launched to Google Play Store yet. So, needs to be installe
 ### Pre-requisite:
 1. Install 'Apk Editor' from Play Store. This app helps install unsigned apps.
 ### Steps to install.
-1. Download Bachao.apk from http://www.droidbin.com/p1bqege6ijujem8836h108nvh43 
-
-2. Open the 'Apk Editor' app.
-
-3. Click 'Select Apk File'.
-
-4. Tap 'Bachao.apk'.
-
-5. Tap 'Common Edit'.
-	
-6. In the 'Install Location' field select 'Internal only'.
-
-7. Tap Save.
-
-8. Ignore the ad.
-
-9. Click 'Install'.
-
-10. You are all set.
+* Download Bachao.apk from http://www.droidbin.com/p1bqege6ijujem8836h108nvh43 
+* Open the 'Apk Editor' app.
+* Click 'Select Apk File'.
+* Tap 'Bachao.apk'.
+* Tap 'Common Edit'.
+* In the 'Install Location' field select 'Internal only'.
+* Tap Save.
+* Ignore the ad.
+* Click 'Install'.
+* You're all set. :) 
 
 ## How to use?
 ### Save Settings:
@@ -62,7 +53,7 @@ The app has not been launched to Google Play Store yet. So, needs to be installe
 * Bachao Service Name: Twitter handle for Bachao Service. 
 * Add Contacts: Twitter handles for emergency contacts.
 
-![Home Page](https://github.com/bachao/Demo/blob/master/3.PNG)
+![](https://github.com/bachao/Demo/blob/master/3.png)
 
 Note: Twitter handles are usually in the format @someone. Please do not enter @ because the system auto appends it.
 
@@ -70,14 +61,15 @@ Note: Twitter handles are usually in the format @someone. Please do not enter @ 
 1.	Press the round ‘Bachao’ button.
 2.	Kindly allow the app to use geo location if asked.
 
-### Example scenario: 
-* Bachao Service: b
-* In danger: a
-* Emergency contact: c
+### Use Case: 
 
-When ‘Bachao’ Button pressed:
-* ‘c’ gets a tweet to contact Bachao Service ‘b’ with a’s location. 
-* ‘c’ and ‘b’ can co-ordinate to provide immediate assistance to ‘a’.
+User 'a' has Bachao Service 'b' and an emergency contact 'c' saved in his settings.
+User 'a' experiences breathing trouble while at home.
+User 'a' presses bachao button.
+‘c’ gets a tweet with a’s location and instructions to contact Bachao Service 'b' immediately. 
+‘c’ and ‘b’ co-ordinate to provide immediate assistance to ‘a’.
+
+![Tweet Sample](https://github.com/bachao/Demo/blob/master/4.PNG)
  
 
 
