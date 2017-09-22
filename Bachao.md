@@ -62,7 +62,7 @@ The app has not been launched to Google Play Store yet. So, needs to be installe
 * Bachao Service Name: Twitter handle for Bachao Service. 
 * Add Contacts: Twitter handles for emergency contacts.
 
-
+![Home Page](https://github.com/bachao/Demo/blob/master/3.PNG)
 
 Note: Twitter handles are usually in the format @someone. Please do not enter @ because the system auto appends it.
 
