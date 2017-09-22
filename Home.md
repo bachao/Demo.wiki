@@ -8,8 +8,8 @@ Bachao is a personal emergency response app which lets you notify emergency cont
 Purpose: The entry point for the app.
  
 The home page contains the following components:
-Button: ‘Settings’ = Go to settings page.
-Button ‘Bachao’ = Press during distress.
+* Button: ‘Settings’ = Go to settings page.
+* Button ‘Bachao’ = Press during distress.
 
 
 
@@ -23,11 +23,11 @@ Purpose: Save important information related to the user and whom to contact duri
 
  
 The settings page contains the following components:
-Button ‘Home’ = Go to home page.
-Text Box ‘Name’ = Enter your full name.
-Text Box ‘Service Name’ = Enter twitter handle of Bachao Service Name. Bachao Service can be a hospital, Ambulance, NGO etc.
-Text Box ‘Emergency Contact’ = Enter twitter handle of personal contact. Emergency contact can be a caregiver, family member or friend etc. You can add up to three contacts.
-Button ‘Submit’ = Save Settings. 
+* Button ‘Home’ = Go to home page.
+* Text Box ‘Name’ = Enter your full name.
+* Text Box ‘Service Name’ = Enter twitter handle of Bachao Service Name. Bachao Service can be a hospital, Ambulance, NGO etc.
+* Text Box ‘Emergency Contact’ = Enter twitter handle of personal contact. Emergency contact can be a caregiver, family member or friend etc. You can add up to three contacts.
+* Button ‘Submit’ = Save Settings. 
 
 
 
