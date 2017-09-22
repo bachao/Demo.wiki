@@ -36,7 +36,7 @@ The app has not been launched to Google Play Store yet. So, needs to be installe
 1. Download Bachao.apk from http://www.droidbin.com/p1bqege6ijujem8836h108nvh43 
 2. Open the 'Apk Editor' app.
 3. Click 'Select Apk File'.
-![](https://github.com/bachao/Demo/blob/master/4.jpg|width=200)
+![](https://github.com/bachao/Demo/blob/master/4.jpg)
 4. Tap 'Bachao.apk'.
 ![](https://github.com/bachao/Demo/blob/master/5.jpg)
 5. Tap 'Common Edit'.
