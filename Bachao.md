@@ -38,28 +38,20 @@ The app has not been launched to Google Play Store yet. So, needs to be installe
 2. Open the 'Apk Editor' app.
 
 3. Click 'Select Apk File'.
-![](https://github.com/bachao/Demo/blob/master/4.jpg)
 
 4. Tap 'Bachao.apk'.
-![](https://github.com/bachao/Demo/blob/master/5.jpg)
 
 5. Tap 'Common Edit'.
-![](https://github.com/bachao/Demo/blob/master/6.jpg)	
-
+	
 6. In the 'Install Location' field select 'Internal only'.
-![](https://github.com/bachao/Demo/blob/master/7.jpg)
 
 7. Tap Save.
 
 8. Ignore the ad.
-![](https://github.com/bachao/Demo/blob/master/8.jpg)
 
 9. Click 'Install'.
-![](https://github.com/bachao/Demo/blob/master/9.jpg)
-![](https://github.com/bachao/Demo/blob/master/10.jpg)
 
 10. You are all set.
-![](https://github.com/bachao/Demo/blob/master/11.jpg)
 
 ## How to use?
 ### Save Settings:
